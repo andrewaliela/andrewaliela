@@ -14,7 +14,7 @@ Founder and systems architect. I build software people trust with their exposure
 **Independent research**
 
 - **[OSINT](https://osint.andrewaliela.com)** - A geospatial intelligence platform that puts public observations on one globe, names the source on every point and labels degraded, stale or unavailable feeds instead of inventing data.
-- **[CitraOS](https://github.com/andrewaliela/citra)** - An independent i686 bare-metal kernel and shell in C++17 and x86 assembly. Multiboot handoff, interrupts, a heap allocator, a cooperative scheduler, an in-memory filesystem and a signature scanner. Source and releases are public.
+- **[CitraOS](https://github.com/andrewaliela/citra)** - An independent i686 bare-metal kernel and shell in C++17 and x86 assembly. Multiboot handoff, interrupts, a heap allocator, a callback registry, an in-memory filesystem and a signature scanner. Source and releases are public.
 
 ## What I work on
 

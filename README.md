@@ -8,8 +8,8 @@ Founder and systems architect. I build software people trust with their exposure
 
 **Products and operations**
 
-- **[iyrin](https://iyrin.raven-innovations-ltd.com)** - Exposure intelligence for individuals and organisations. Verified identifiers, named public sources, an ordered fix list, and no raw breach data retained. Operated by Raven Innovations Ltd.
-- **[Raven Innovations Ltd](https://raven-innovations-ltd.com)** - The company behind iyrin. Business software built for African operating constraints and delivered globally.
+- **[iyrin](https://iyrin.raven-innovations-ltd.com)** - Exposure intelligence for individuals and organisations. Verified identifiers, named public sources, an ordered fix list, and no raw breach data retained. Operated by Raven Innovations.
+- **[Raven Innovations](https://raven-innovations-ltd.com)** - The company behind iyrin. Business software built for African operating constraints and delivered globally.
 
 **Independent research**
 
@@ -23,4 +23,4 @@ Systems architecture, security engineering, infrastructure, exposure intelligenc
 ## Elsewhere
 
 - [andrewaliela.com](https://andrewaliela.com) - the full portfolio, roles and client work.
-- [Raven Innovations Ltd](https://raven-innovations-ltd.com/products) - what the company operates and the independent research around it.
+- [Raven Innovations](https://raven-innovations-ltd.com/products) - what the company operates and the independent research around it.

@@ -4,13 +4,7 @@ I design and run software people trust with their exposure: iyrin (eye-rin), exp
 
 ## Current projects
 
-**Products and operations**
-
-- **[iyrin](https://iyrin.raven-innovations-ltd.com)** - Exposure intelligence for individuals and organisations. Verified identifiers, named public sources, an ordered fix list, and no raw breach data retained. Operated by Raven Innovations.
-- **[Raven Innovations](https://raven-innovations-ltd.com)** - The company behind iyrin. Business software built for African operating constraints and delivered globally.
-
-**Independent research**
-
+- **[iyrin](https://iyrin.raven-innovations-ltd.com)** - iyrin monitors your digital footprint and helps you secure your data; it automates reconnaissance, cites exposure and gives you a practical step-by-step remediation strategy when leaked data is found.
 - **[OSINT](https://osint.andrewaliela.com)** - A geospatial intelligence platform that puts public observations on one globe, names the source on every point and labels degraded, stale or unavailable feeds instead of inventing data.
 - **[CitraOS](https://github.com/andrewaliela/citra)** - An independent i686 bare-metal kernel and shell in C++17 and x86 assembly. Multiboot handoff, interrupts, a heap allocator, a callback registry, an in-memory filesystem and a signature scanner. Source and releases are public.
 

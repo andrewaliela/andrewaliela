@@ -1,8 +1,6 @@
 # Andrew Aliela
 
-Founder and systems architect. I build software people trust with their exposure: security, infrastructure and information systems that have to work on a bad day.
-
-[andrewaliela.com](https://andrewaliela.com) · [iyrin](https://iyrin.raven-innovations-ltd.com) · [Raven Innovations](https://raven-innovations-ltd.com) · [X](https://x.com/andrewaliela) · [LinkedIn](https://linkedin.com/in/andrewaliela) · [andrew@andrewaliela.com](mailto:andrew@andrewaliela.com)
+I design and run software people trust with their exposure: iyrin (eye-rin), exposure intelligence for individuals and organisations, alongside an open source intelligence globe and CitraOS. Founder of Raven Innovations.
 
 ## Current projects
 
@@ -20,7 +18,4 @@ Founder and systems architect. I build software people trust with their exposure
 
 Systems architecture, security engineering, infrastructure, exposure intelligence and low-level systems programming. I care about provenance, clear failure states and software that can be checked rather than trusted.
 
-## Elsewhere
-
 - [andrewaliela.com](https://andrewaliela.com) - the full portfolio, roles and client work.
-- [Raven Innovations](https://raven-innovations-ltd.com/products) - what the company operates and the independent research around it.

@@ -5,7 +5,7 @@ I design and run software trusted with exposure and compliance for both individu
 ## Current projects
 
 - **[iyrin](https://iyrin.raven-innovations-ltd.com)** - Exposure intelligence for people and organisations: what has leaked, what it exposes and what to fix first.
-- - **[thibitisha](https://thibitisha.raven-innovations-ltd.com)** - Payroll, statutory computation and an audit trail for Kenyan companies: PAYE, NSSF, SHIF and the housing levy, with the applied rule attached.
+- **[thibitisha](https://thibitisha.raven-innovations-ltd.com)** - Payroll, statutory computation and an audit trail for Kenyan companies: PAYE, NSSF, SHIF and the housing levy, with the applied rule attached.
 - **[OSINT](https://osint.andrewaliela.com)** - An interactive globe that makes publicly sourced geospatial information legible and navigable.
 - **[CitraOS](https://github.com/andrewaliela/citra)** - A minimal freestanding x86 kernel and shell written as a study of how a machine starts from nothing.
 

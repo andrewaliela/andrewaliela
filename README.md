@@ -1,6 +1,6 @@
 # Andrew Aliela
 
-I design and run software trusted with exposure and compliance for both individuals and organisations, alongside an open source intelligence globe and an x86 kernel; Founder of Raven Innovations.
+I design and run software trusted with exposure and compliance for both individuals and organisations, alongside an open source intelligence globe and an x86 kernel; Founder of Raven Innovations Ltd.
 
 ## Current projects
 

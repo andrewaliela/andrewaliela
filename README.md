@@ -1,28 +1,26 @@
 # Andrew Aliela
 
-I design and run software trusted with exposure and compliance for both individuals and organisations, alongside an open source intelligence globe and an x86 kernel; Founder of Raven Innovations Ltd.
+Founder & Systems Architect. I design and run software trusted with exposure, compliance and operational data, and work with teams building security or information products that need systems architecture, security engineering or infrastructure.
 
-## Current projects
+Founder of **Raven Innovations** (a business name registered in Kenya, BN-WLSPQBAR).
 
-- **[iyrin](https://iyrin.cloud)** - Exposure intelligence for people and organisations: what has leaked, what it exposes and what to fix first.
-- **[thibitisha](https://thibitisha.raven-innovations-ltd.com)** - Payroll, statutory computation and an audit trail for Kenyan companies: PAYE, NSSF, SHIF and the housing levy, with the applied rule attached.
-- **[OSINT](https://osint.andrewaliela.com)** ([source](https://github.com/andrewaliela/osint)) - An interactive globe that makes publicly sourced geospatial information legible and navigable.
-- **[CitraOS](https://github.com/andrewaliela/citra)** ([source](https://github.com/andrewaliela/citra)) - A minimal freestanding x86 kernel and shell written as a study of how a machine starts from nothing.
+## Selected work
 
-## What I work on
+- **[iyrin](https://iyrin.cloud)** — the exposure service for people and organisations: verify the identifiers you own, see what is already public, and follow ordered fix steps.
+- **[thibitisha](https://thibitisha.raven-innovations-ltd.com)** — Kenyan payroll, statutory compliance and accounting workspace with effective-dated rules and an audit trail.
+- **[OSINT](https://osint.andrewaliela.com)** ([source](https://github.com/andrewaliela/osint)) — an interactive globe for publicly sourced geospatial information with source coverage and timestamps.
+- **[CitraOS](https://github.com/andrewaliela/citra)** — a minimal freestanding x86 kernel and shell written as systems research.
 
-Systems architecture, security engineering, infrastructure, exposure intelligence and low-level systems programming. I care about provenance, clear failure states and software that can be checked rather than trusted.
+## About and contact
 
-- [andrewaliela.com](https://andrewaliela.com) - My portfolio
-- [raven-innovations-ltd.com](https://raven-innovations-ltd.com) - Company portfolio
+- Website and online profile: [andrewaliela.com/about](https://andrewaliela.com/about/)
+- Company: [raven-innovations-ltd.com](https://raven-innovations-ltd.com)
+- Email: [andrew@andrewaliela.com](mailto:andrew@andrewaliela.com)
+- LinkedIn: [linkedin.com/in/andrewaliela](https://www.linkedin.com/in/andrewaliela)
+- GitHub: [github.com/andrewaliela](https://github.com/andrewaliela)
+- X: [x.com/andrewaliela](https://x.com/andrewaliela)
+- Telegram: [t.me/andrewaliela](https://t.me/andrewaliela)
 
-## Elsewhere
+Based in Nairobi, Kenya (EAT, UTC+3). I aim to reply within two working days. Security reports: security@iyrin.cloud (see [raven-innovations-ltd.com/security](https://raven-innovations-ltd.com/security/)).
 
-- [LinkedIn](https://www.linkedin.com/in/andrewaliela)
-- [GitHub](https://github.com/andrewaliela)
-- [X](https://x.com/andrewaliela)
-- [daily.dev](https://daily.dev/andrewaliela)
-- [Reddit](https://www.reddit.com/user/andrewaliela/)
-- [Discord](https://discord.com/users/andrewaliela)
-- [WhatsApp](https://wa.me/andrewaliela)
-- [Telegram](https://t.me/andrewaliela)
+Accepted engagements: systems architecture, security engineering and infrastructure for teams building security or information products. Scope, fees, responsibilities and delivery terms are agreed separately in writing.

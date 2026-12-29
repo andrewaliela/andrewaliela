@@ -7,7 +7,7 @@ I design and run software trusted with exposure, compliance and operational data
 - **[iyrin](https://iyrin.cloud)** — the exposure service for people and organisations: verify the identifiers you own, see what is already public, and follow ordered fix steps.
 - **[thibitisha](https://thibitisha.raven-innovations-ltd.com)** — Kenyan payroll, statutory compliance and accounting workspace with effective-dated rules and an audit trail.
 - **[OSINT](https://osint.andrewaliela.com)** ([source](https://github.com/andrewaliela/osint)) — an interactive globe for publicly sourced geospatial information with source coverage and timestamps.
-- **[CitraOS](https://github.com/andrewaliela/citra)** ([source](https://github.com/andrewaliela/citra)) — a minimal freestanding x86 kernel and shell written as systems research.
+- **[CitraOS](https://citra.andrewaliela.com)** ([source](https://github.com/andrewaliela/citra)) — a minimal freestanding x86 kernel and shell written as systems research.
 
 ## About and contact
 

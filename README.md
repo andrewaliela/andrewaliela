@@ -10,7 +10,7 @@ iyrin monitors your digital footprint, identifies leaked data and offers practic
 - **[OSINT](https://osint.andrewaliela.com)** ([source](https://github.com/andrewaliela/osint)): an interactive globe for publicly sourced geospatial information with source coverage and timestamps.
 - **[CitraOS](https://citra.andrewaliela.com)** ([source](https://github.com/andrewaliela/citra)): a minimal freestanding x86 kernel and shell written as systems research.
 
-## About and contact
+## Where to reach me
 
 - Profile: [andrewaliela.com/profile](https://andrewaliela.com/profile/)
 - Company: [raven-innovations-ltd.com](https://raven-innovations-ltd.com)
